@@ -3,3 +3,6 @@
 
 # Local tooling / preview helpers (not part of the site)
 .claude/
+
+# Raw artist deliveries (converted copies live in media/)
+CHICKEN_SALT_FINAL_MIX/
